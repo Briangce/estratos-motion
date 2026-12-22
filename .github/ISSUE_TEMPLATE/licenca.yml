@@ -1,0 +1,21 @@
+name: Solicitar licença
+description: Pedir licença de Caldeira ou Isofrente para uma produção audiovisual
+title: "Interesse em licença de Estratos Motion"
+body:
+  - type: dropdown
+    id: clip
+    attributes:
+      label: Clipe
+      options:
+        - Caldeira por R$419
+        - Isofrente por R$419
+        - Coleção com os dois por R$690
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Meio de uso
+      description: "Exemplo: vídeo de marca, abertura de evento ou exibição em TV. Sem dados pessoais ou informações confidenciais neste formulário."
+    validations:
+      required: true
